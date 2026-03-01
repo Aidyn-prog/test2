@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <div th:insert="links.html"></div>
+
+</head>
+<body>
+<div th:insert="nav.html"></div>
+
+<form METHOD="post" action="/add-studentInList">
+<div class="container mt-3 my-4">
+    <div class="row justify-content-center">
+        <div class="col-12 col-md-6">
+
+            <div class="mb-3">
+                <label class="form-label fw-semibold"  >NAME :</label>
+                <input type="text" class="form-control" name="name" placeholder="Insert name :">
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label fw-semibold">SURNAME :</label>
+                <input type="text" class="form-control"  name="surname" placeholder="Insert surname :">
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label fw-semibold" >EXAM :</label>
+                <input type="number" class="form-control" name="exam" placeholder="Insert exam :">
+            </div>
+
+            <button class="btn btn-success" >ADD STUDENT</button>
+
+        </div>
+    </div>
+</div>
+</form>
+
+</body>
+</html>

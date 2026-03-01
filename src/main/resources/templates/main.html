@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <th:block th:insert="links.html"></th:block></head>
+    <style>
+         .fail-row td{
+        color: red !important;
+        font-weight: 700;
+         }
+    </style>
+<body>
+<div th:insert="nav.html"></div>
+
+ <div>
+     <table class="table table-striped" >
+         <thead >
+         <tr>
+             <th>ID</th>
+             <th>NAME</th>
+             <th>SURNAME</th>
+             <th>EXAM</th>
+             <th>MARK</th>
+         </tr>
+         </thead>
+         <tbody>
+         <tr th:each="st:${students}" th:classappend="${st.exam < 50} ? 'fail-row' : ''">
+             <td th:text="${st.id}"></td>
+             <td th:text="${st.name}"></td>
+             <td th:text="${st.surname}"></td>
+             <td th:text="${st.exam}"></td>
+             <td th:text="${st.mark}"></td>
+         </tr>
+         </tbody>
+     </table>
+ </div>
+
+</body>
+</html>
